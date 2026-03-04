@@ -1,0 +1,15 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 4,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "php.validate.enable": true,
+  "php.validate.executablePath": "php",
+  "intelephense.environment.phpVersion": "8.1.0",
+  "intelephense.files.maxMemory": 4096,
+  "prettier.requireConfig": false,
+  "prettier.singleQuote": true,
+  "prettier.tabWidth": 4,
+  "prettier.useTabs": false,
+  "path-intellisense.autoSlashAfterDirectory": true
+}

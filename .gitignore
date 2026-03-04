@@ -1,0 +1,6 @@
+oracleJdk-25/
+node_modules/
+vendor/
+.env
+*.zip
+*.exe
